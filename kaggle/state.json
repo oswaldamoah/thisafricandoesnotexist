@@ -1,0 +1,13 @@
+{
+  "status": "idle",
+  "kaggleStatus": "complete",
+  "lastStarted": 1798239264600,
+  "lastPoll": 1798253955838,
+  "batchId": "c9f4eaa9",
+  "jobs": [],
+  "lastError": null,
+  "pushOutput": "Kernel version 36 successfully pushed.  Please check progress at https://www.kaggle.com/code/ofreezy/thisafrican-faces-cloud",
+  "lastFinished": 1798253977180,
+  "lastImported": 120,
+  "lastModel": "realvisxl_v5.0"
+}
